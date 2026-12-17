@@ -1,0 +1,6 @@
+[package]
+name = "swipp-install-plan"
+version = "0.1.0"
+edition = "2021"
+description = "Validation policy for SwippOS install plans"
+license = "MIT"
