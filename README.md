@@ -1,7 +1,5 @@
 # SwippOS installer-os
 
-![SwippOS wave](assets/icon.png)
-
 The installer and boot handoff for [SwippOS](https://github.com/SwippOS), the
 custom operating system built around the XNU-inspired
 [kernel-xnu](https://github.com/SwippOS/kernel-xnu).
