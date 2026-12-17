@@ -1,0 +1,7 @@
+# Example only. The skeleton reads no config and writes no disk.
+[install]
+dry_run = true
+# target_disk must be confirmed explicitly by a human before real writes.
+target_disk = ""
+[kernel]
+repository = "SwippOS/kernel-xnu"
